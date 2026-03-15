@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Environment Files
+.env
+.env.local
+
+# Build Artifacts
+dist/
+build/
+*.exe
+*.dll
+
+# IDEs
+.vscode/
+.idea/
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Data (optional, depending on project)
+data/*.json
+data/*.sqlite
+!data/example.json

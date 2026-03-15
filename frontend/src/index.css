@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --quantum-maroon: #4a0404;
+  --space-black: #050505;
+  --lavender: #e6e6fa;
+  --rose-accent: #ff007f;
+}
+
+body {
+  margin: 0;
+  background-color: var(--space-black);
+  color: var(--lavender);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+
+.glass-panel {
+  background: rgba(20, 10, 10, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(255, 0, 127, 0.5);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--quantum-maroon), var(--rose-accent));
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
